@@ -1,0 +1,73 @@
+SIPASDIK/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+├── package.json
+├── composer.json
+│
+├── database/
+│   ├── migrations/
+│   ├── seeders/
+│   └── sipasdik.sql
+│
+├── docs/
+│   ├── Flowchart.pdf
+│   ├── ERD.png
+│   ├── UseCaseDiagram.png
+│   ├── ActivityDiagram.png
+│   ├── API_Documentation.pdf
+│   └── UserManual.pdf
+│
+├── public/
+│   ├── index.php
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── assets/
+│
+├── app/
+│   ├── Controllers/
+│   │     ├── DashboardController.php
+│   │     ├── LoginController.php
+│   │     ├── UserController.php
+│   │     ├── AssetController.php
+│   │     ├── SchoolController.php
+│   │     ├── ReportController.php
+│   │     └── APIController.php
+│   │
+│   ├── Models/
+│   │     ├── User.php
+│   │     ├── Asset.php
+│   │     ├── School.php
+│   │     ├── Category.php
+│   │     ├── Condition.php
+│   │     └── Report.php
+│   │
+│   ├── Middleware/
+│   ├── Helpers/
+│   └── Config/
+│
+├── resources/
+│   ├── views/
+│   │     ├── dashboard/
+│   │     ├── login/
+│   │     ├── assets/
+│   │     ├── schools/
+│   │     ├── reports/
+│   │     └── layouts/
+│   │
+│   └── components/
+│
+├── routes/
+│   ├── web.php
+│   └── api.php
+│
+├── storage/
+│   ├── uploads/
+│   ├── reports/
+│   └── logs/
+│
+├── tests/
+│
+└── .env.example
